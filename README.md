@@ -1,4 +1,4 @@
 Repositorio de Escritos Históricos
-- Javier Andrés Martínez Ballagas -
+por Javier Andrés Martínez Ballagas 
 
 Escrito 1: 
